@@ -14,7 +14,7 @@ export default function Credentials() {
         <span>STARS ON GLASS KEEP</span>
       </div>
       <div>
-        <strong>50K+</strong>
+        <strong>100K+</strong>
         <span>GRAIN DOWNLOADS</span>
       </div>
     </div>

@@ -111,7 +111,7 @@ export const projects = [
     description:
       "An independently built Android camera that brings film-inspired color and texture into the moment of capture.",
     tags: ["CameraX", "OpenGL ES", "Real-time imaging"],
-    signal: "50K+ downloads",
+    signal: "100K+ downloads",
     url: "https://play.google.com/store/apps/details?id=com.graincamera",
     action: "View on Google Play",
     challenge:
@@ -119,7 +119,7 @@ export const projects = [
     approach:
       "CameraX capture and a real-time OpenGL pipeline connect film presets, editable looks and on-device processing.",
     outcome:
-      "Published on Google Play with 50K+ downloads. Independent listing: 4.4/5 aggregate rating (October 2026; store ratings vary by region).",
+      "Published on Google Play with 100K+ downloads. Independent listing: 4.4/5 aggregate rating (October 2026; store ratings vary by region).",
     secondary: "https://chrome-stats.com/d/com.graincamera",
     secondaryLabel: "Independent app listing",
   },
