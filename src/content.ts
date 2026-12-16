@@ -1,9 +1,77 @@
 export const links = {
   github: "https://github.com/nikunjsingh93",
   linkedin: "https://www.linkedin.com/in/nikunjsingh93/",
-  // Set to a filename in public/ only when the candidate's real résumé is available.
+  // Put a PDF in public/ and set its filename here to show a download link.
   resume: null as string | null,
 };
+
+export const jobs = [
+  {
+    company: "Arrow Electronics",
+    unit: "SiliconExpert Technologies",
+    role: "Frontend Software Engineer",
+    dates: "Jul 2019 – Present",
+    impact: [
+      {
+        value: "30",
+        title: "Faster page loads",
+        detail:
+          "Built and launched an Angular-based Supply Chain module integrated with REST APIs.",
+      },
+      {
+        value: "20",
+        title: "Higher user engagement",
+        detail:
+          "Redesigned the Compliance and Reports experiences, improving information architecture and interactions.",
+      },
+    ],
+    points: [
+      "Developed reusable UI patterns across SaaS product modules for consistency, maintainability and responsive behavior.",
+      "Developing React interfaces for an AI-focused initiative, partnering with product and backend teams on customer-facing workflows.",
+    ],
+  },
+  {
+    company: "Monster Worldwide",
+    unit: null,
+    role: "Frontend Developer",
+    dates: "Jun 2018 – Aug 2018",
+    impact: [],
+    points: [
+      "Built AngularJS and LESS components for Monster Government Solutions websites and integrated Swagger-documented APIs.",
+    ],
+  },
+];
+
+export const education = [
+  {
+    degree: "M.S. in Information Systems",
+    school: "Northeastern University, Boston",
+    date: "May 2019",
+  },
+  {
+    degree: "B.E. in Computer Engineering",
+    school: "Mumbai University, Mumbai",
+    date: "Jun 2016",
+  },
+];
+
+export const skills = [
+  {
+    group: "Frontend",
+    items:
+      "React, Angular, TypeScript, JavaScript, HTML5, CSS3, Tailwind CSS, Material UI, Kendo UI",
+  },
+  {
+    group: "Architecture",
+    items:
+      "Component-based UI, REST APIs, OpenAPI, responsive design, accessibility, performance",
+  },
+  {
+    group: "Full stack",
+    items:
+      "Node.js, Express, SQLite, MySQL, Docker, Git, Vite, Webpack, Lighthouse, Figma",
+  },
+];
 
 export const projects = [
   {
@@ -16,9 +84,9 @@ export const projects = [
     image: "glass-keep.webp",
     alt: "Glass Keep’s actual desktop interface with a sidebar, note editor and colorful note cards.",
     description:
-      "A self-hosted notes app that pairs a glass-inspired interface with the everyday reliability of offline editing.",
-    tags: ["React", "Tailwind", "Express", "SQLite"],
-    signal: "600+ GitHub stars",
+      "A self-hosted, full-stack notes app with collaboration, Markdown, AI-assisted search and offline editing.",
+    tags: ["React", "Tailwind", "Express", "SQLite", "Docker"],
+    signal: "600+ stars, 50+ forks",
     url: "https://github.com/nikunjsingh93/react-glass-keep",
     action: "Explore repository",
     challenge:
@@ -66,7 +134,7 @@ export const projects = [
     alt: "Official Mochu AI Android welcome screen with its private assistant chat interface.",
     description:
       "A local-first Android assistant for conversations, documents and building web, React and Python projects.",
-    tags: ["Kotlin", "Jetpack Compose", "Local LLMs"],
+    tags: ["Kotlin", "Jetpack Compose", "LiteRT-LM", "llama.cpp"],
     signal: "On-device by default",
     url: "https://github.com/nikunjsingh93/Mochu-Local-AI-Assistant",
     action: "Explore repository",
@@ -75,7 +143,7 @@ export const projects = [
     approach:
       "Compose interfaces connect local models with chat, documents and project previews. Optional web and home-server features extend the experience.",
     outcome:
-      "An open-source Android app with downloadable releases, a built-in coding workspace and support for local model runtimes.",
+      "An open-source Android app with document and photo Q&A, voice, and a coding workspace with live previews and APK/ZIP export.",
     secondary:
       "https://github.com/nikunjsingh93/Mochu-Local-AI-Assistant/releases/latest",
     secondaryLabel: "View releases",
@@ -91,7 +159,7 @@ export const projects = [
     alt: "Liquid Photos’ actual desktop gallery with folder navigation and a grid of photographs.",
     description:
       "A self-hosted photo and video viewer that makes a large personal library feel browsable again.",
-    tags: ["React", "Node.js", "Media optimization"],
+    tags: ["React", "Node.js", "SQLite", "FFmpeg"],
     signal: "Built for large libraries",
     url: "https://github.com/nikunjsingh93/react-liquid-photos",
     action: "Explore repository",

@@ -5,9 +5,11 @@
   --color-ink: #e6e9e5;
   --color-burgundy: #d7a1a8;
   --font-sans:
-    "Cascadia Code", "SFMono-Regular", Consolas, "Liberation Mono", monospace;
+    "Cascadia Code Variable", "Cascadia Code", "SFMono-Regular", Consolas,
+    "Liberation Mono", monospace;
   --font-editorial:
-    "Cascadia Code", "SFMono-Regular", Consolas, "Liberation Mono", monospace;
+    "Cascadia Code Variable", "Cascadia Code", "SFMono-Regular", Consolas,
+    "Liberation Mono", monospace;
 }
 
 :root {
@@ -86,7 +88,7 @@ h4 {
 }
 
 .eyebrow {
-  font-size: 10px;
+  font-size: 12px;
   font-weight: 500;
   line-height: 1.6;
   letter-spacing: 0.15em;
@@ -148,7 +150,7 @@ h4 {
   z-index: 99;
   padding: 14px 20px;
   background: #e6e9e5;
-  color: #fff;
+  color: #111518;
 }
 
 .skip-link:focus {
@@ -220,7 +222,7 @@ h2 em {
   align-items: center;
   gap: 24px;
   padding: 15px 21px;
-  font-size: 11px;
+  font-size: 12px;
   white-space: nowrap;
   flex-shrink: 0;
   transition:
@@ -256,7 +258,7 @@ a:hover .arrow {
   justify-content: space-between;
   gap: 22px;
   padding-block: 8px;
-  font-size: 11px;
+  font-size: 12px;
   border-bottom: 1px solid currentColor;
 }
 
@@ -267,7 +269,7 @@ a:hover .arrow {
 .hero-caption {
   color: var(--muted);
   margin-top: 30px;
-  font-size: 10px;
+  font-size: 12px;
 }
 
 .hero-art {
@@ -281,7 +283,7 @@ a:hover .arrow {
   display: flex;
   justify-content: space-between;
   gap: 10px;
-  font-size: 8px;
+  font-size: 12px;
   letter-spacing: 0.13em;
   margin-bottom: 17px;
 }
@@ -320,7 +322,7 @@ a:hover .arrow {
   gap: 6px;
   padding: 16px 3px;
   align-items: center;
-  font-size: 7px;
+  font-size: 12px;
   letter-spacing: 0.13em;
   padding-left: 110px;
   flex-wrap: wrap;
@@ -351,7 +353,7 @@ a:hover .arrow {
 }
 
 .art-stamp span {
-  font-size: 8px;
+  font-size: 12px;
   letter-spacing: 0.14em;
 }
 
@@ -369,7 +371,7 @@ a:hover .arrow {
   justify-content: end;
   gap: 10px;
   margin: 32px -14px 0 0;
-  font-size: 8px;
+  font-size: 12px;
   letter-spacing: 0.13em;
 }
 
@@ -380,34 +382,16 @@ a:hover .arrow {
   background: #a28a55;
 }
 
-.sculpture {
+.spark {
   position: absolute;
-  width: 150px;
-  height: 150px;
-  bottom: -12px;
-  left: -39px;
+  width: 92px;
+  height: 92px;
+  bottom: 8px;
+  left: -12px;
+  stroke: #988049;
+  stroke-width: 5;
+  transform: rotate(-12deg);
   pointer-events: none;
-}
-
-.sculpture-fallback {
-  position: absolute;
-  inset: 0;
-  display: grid;
-  place-items: center;
-  font-family: Georgia, serif;
-  font-size: 100px;
-  color: #988049;
-  transform: rotate(-20deg);
-}
-
-.sculpture:has(.rendered) .sculpture-fallback {
-  display: none;
-}
-
-.accent-scene {
-  position: relative;
-  width: 150px;
-  height: 150px;
 }
 
 .credentials {
@@ -446,7 +430,7 @@ a:hover .arrow {
 }
 
 .credentials > div > span {
-  font-size: 8px;
+  font-size: 12px;
   letter-spacing: 0.12em;
   line-height: 1.7;
   max-width: 90px;
@@ -513,7 +497,7 @@ h2 {
   position: absolute;
   top: 18px;
   left: 22px;
-  font-size: 8px;
+  font-size: 12px;
   letter-spacing: 0.1em;
   color: #d2ddca;
 }
@@ -606,6 +590,11 @@ h2 {
   background: #30372f;
 }
 
+.glass .project-visual,
+.liquid .project-visual {
+  align-items: flex-start;
+}
+
 .project-heading {
   display: flex;
   justify-content: space-between;
@@ -614,7 +603,7 @@ h2 {
 }
 
 .project-heading .eyebrow {
-  font-size: 8px;
+  font-size: 12px;
   letter-spacing: 0.13em;
   color: var(--muted);
 }
@@ -654,7 +643,7 @@ h2 {
 }
 
 .tags span {
-  font-size: 9px;
+  font-size: 12px;
   border: 1px solid #cfcec3;
   padding: 5px 9px;
 }
@@ -670,7 +659,7 @@ h2 {
 }
 
 .project-signal {
-  font-size: 9px;
+  font-size: 12px;
   color: #bdcdb1;
 }
 
@@ -679,7 +668,7 @@ h2 {
 }
 
 .case-study > .eyebrow {
-  font-size: 10px;
+  font-size: 12px;
   color: #aeb9b8;
 }
 
@@ -689,10 +678,10 @@ h2 {
 
 .case-study dl > div {
   display: grid;
-  grid-template-columns: 67px 1fr;
+  grid-template-columns: 80px 1fr;
   gap: 12px;
   margin-top: 11px;
-  font-size: 11px;
+  font-size: 12px;
   line-height: 1.8;
 }
 
@@ -706,7 +695,7 @@ h2 {
 }
 
 .small-link {
-  font-size: 10px;
+  font-size: 12px;
   display: inline-block;
   border-bottom: 1px solid #b6b7ab;
   margin-top: 16px;
@@ -754,10 +743,6 @@ h2 {
   margin-block: 26px;
 }
 
-.experience-detail > .eyebrow {
-  color: #b4c7aa;
-}
-
 .experience-detail h3 {
   font-size: 21px;
   font-weight: 500;
@@ -772,13 +757,6 @@ h2 {
 .role {
   margin-top: 8px;
   font-size: 12px;
-}
-
-.experience-detail > p:not(.eyebrow, .role, .metric-note) {
-  color: #b4c2b8;
-  font-size: 12px;
-  line-height: 1.9;
-  margin-block: 22px 30px;
 }
 
 .impact-row {
@@ -807,16 +785,62 @@ h2 {
 }
 
 .impact-row p {
-  font-size: 11px;
+  font-size: 12px;
   color: #b4c2b8;
   line-height: 1.8;
   margin-top: 5px;
 }
 
-.metric-note {
-  font-size: 9px;
-  color: #b3c2ae;
+.job + .job {
+  margin-top: 40px;
+  padding-top: 34px;
+  border-top: 1px solid #3a4942;
+}
+
+.job h3 {
+  margin-top: 0;
+}
+
+.job .role {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 4px 20px;
+  margin-bottom: 24px;
+}
+
+.job-dates {
+  color: #b4c7aa;
+}
+
+.job-points {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  color: #b4c2b8;
+  font-size: 13px;
   line-height: 1.8;
+}
+
+.impact-row + .job-points {
+  border-top: 1px solid #3a4942;
+  padding-top: 20px;
+}
+
+.job-points li {
+  position: relative;
+  padding-left: 20px;
+}
+
+.job-points li + li {
+  margin-top: 10px;
+}
+
+.job-points li::before {
+  content: "–";
+  position: absolute;
+  left: 0;
+  color: #b4c7aa;
 }
 
 .about-section {
@@ -868,18 +892,21 @@ h2 {
 
 .education .eyebrow,
 .skills .eyebrow {
-  font-size: 8px;
+  font-size: 12px;
   color: var(--muted);
 }
 
 .education h3 {
   font-size: 15px;
   font-weight: 500;
-  margin-top: 9px;
 }
 
-.education > p {
-  font-size: 11px;
+.degree {
+  margin-top: 14px;
+}
+
+.degree > p {
+  font-size: 12px;
   color: var(--muted);
   margin-top: 4px;
 }
@@ -888,15 +915,26 @@ h2 {
   margin-top: 23px;
 }
 
-.skills > p {
-  font-size: 11px;
-  line-height: 2.1;
-  margin-top: 10px;
+.skills dl {
+  margin: 6px 0 0;
 }
 
-.skills > p span {
-  color: #8c7755;
-  padding-inline: 4px;
+.skills dl > div {
+  display: grid;
+  grid-template-columns: 110px 1fr;
+  gap: 12px;
+  margin-top: 12px;
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+.skills dt {
+  font-weight: 500;
+}
+
+.skills dd {
+  margin: 0;
+  color: var(--muted);
 }
 
 .contact-section {
@@ -907,7 +945,7 @@ h2 {
 
 .contact-section .eyebrow {
   color: #ebd7cf;
-  font-size: 9px;
+  font-size: 12px;
 }
 
 .contact-heading {
@@ -999,7 +1037,7 @@ h2 {
 
 .site-footer > a:not(.wordmark),
 .site-footer > span {
-  font-size: 9px;
+  font-size: 12px;
   color: var(--muted);
 }
 
@@ -1016,7 +1054,6 @@ h2 {
 .text-link,
 .button,
 .role,
-.experience-detail > p:not(.eyebrow, .role, .metric-note),
 .impact-row p,
 .case-study dl > div {
   font-size: 13px;
@@ -1025,17 +1062,15 @@ h2 {
 .tags span,
 .project-signal,
 .small-link,
-.metric-note,
-.skills > p,
-.education > p {
-  font-size: 11px;
+.degree > p {
+  font-size: 12px;
 }
 
 .project-heading .eyebrow,
 .education .eyebrow,
 .skills .eyebrow,
 .hero-kicker {
-  font-size: 10px;
+  font-size: 12px;
 }
 
 em,
@@ -1103,15 +1138,12 @@ em,
 
   .art-stamp {
     right: -5px;
-    width: 90px;
-    height: 90px;
+    width: 104px;
+    height: 104px;
   }
 
   .art-stamp strong {
-    font-size: 32px;
-  }
-
-  .hero-kicker {
+    font-size: 19px;
   }
 
   .credentials {
@@ -1191,7 +1223,7 @@ em,
     background: none;
     border: 1px solid #c3c5b9;
     padding: 9px 13px;
-    font-size: 11px;
+    font-size: 12px;
   }
 
   .navigation {
@@ -1270,42 +1302,39 @@ em,
   }
 
   .art-label {
-    font-size: 7px;
+    font-size: 12px;
   }
 
   .art-stamp {
-    width: 82px;
-    height: 82px;
+    width: 100px;
+    height: 100px;
     top: 62px;
     right: 0;
   }
 
   .art-stamp strong {
-    font-size: 21px;
+    font-size: 17px;
   }
 
-  .art-stamp span {
-    font-size: 6px;
+  .art-stamp span,
+  .art-label {
+    letter-spacing: 0.03em;
   }
 
   .frame-caption span:last-child {
-    font-size: 10px;
+    font-size: 12px;
   }
 
-  .sculpture {
-    bottom: -17px;
-    left: -15px;
-    width: 100px;
-    height: 100px;
-  }
-
-  .sculpture-fallback {
-    font-size: 80px;
+  .spark {
+    bottom: 4px;
+    left: 0;
+    width: 62px;
+    height: 62px;
   }
 
   .art-footnote {
     margin-top: 29px;
-    font-size: 7px;
+    font-size: 12px;
   }
 
   .credentials {
@@ -1341,7 +1370,7 @@ em,
   }
 
   .credentials > div > span {
-    font-size: 7px;
+    font-size: 12px;
     max-width: none;
     letter-spacing: 0.05em;
   }
@@ -1418,11 +1447,11 @@ em,
 
   .project-signal {
     text-align: right;
-    font-size: 10px;
+    font-size: 12px;
   }
 
   .case-study dl > div {
-    grid-template-columns: 63px 1fr;
+    grid-template-columns: 80px 1fr;
   }
 
   .work-bottom > p {
@@ -1504,7 +1533,7 @@ em,
   }
 
   .site-footer > span {
-    font-size: 8px;
+    font-size: 12px;
   }
 
   .hero-actions .button {
@@ -1514,7 +1543,7 @@ em,
   }
 
   .hero-actions .text-link {
-    font-size: 11px;
+    font-size: 12px;
     gap: 12px;
     white-space: nowrap;
   }
@@ -1546,7 +1575,7 @@ em,
     scroll-padding-top: 104px;
   }
   .hero-kicker {
-    font-size: 11px;
+    font-size: 12px;
     line-height: 1.8;
   }
 }
@@ -1562,7 +1591,7 @@ em,
   }
 
   .hero-actions .text-link {
-    font-size: 10px;
+    font-size: 12px;
     gap: 9px;
   }
 }
@@ -1583,7 +1612,6 @@ em,
 @media print {
   .navigation,
   .menu-toggle,
-  .sculpture,
   .hero-art,
   .skip-link,
   .contact-circle {

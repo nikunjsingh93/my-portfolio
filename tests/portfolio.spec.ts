@@ -8,8 +8,8 @@ test("complete reading path, responsive assets and accessible content", async ({
   page.on("pageerror", (error) => errors.push(error.message));
   await page.goto("./");
   await expect(page.getByRole("heading", { level: 1 })).toBeVisible();
-  await expect(page.getByRole("article")).toHaveCount(4);
-  for (const article of await page.getByRole("article").all()) {
+  await expect(page.locator("#work article")).toHaveCount(4);
+  for (const article of await page.locator("#work article").all()) {
     await article.scrollIntoViewIfNeeded();
     await expect(article.locator("img")).toHaveJSProperty("complete", true);
     expect(
@@ -51,7 +51,10 @@ test("complete reading path, responsive assets and accessible content", async ({
     await expect(page).toHaveURL(/#about$/);
   }
   if (testInfo.project.name === "reduced-motion")
-    expect(await page.locator("canvas").count()).toBe(0);
+    await expect(page.locator(".hero-copy")).toHaveCSS(
+      "animation-name",
+      "none",
+    );
   expect(errors).toEqual([]);
 });
 

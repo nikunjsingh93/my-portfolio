@@ -1,50 +1,47 @@
-# Nikunj Singh — portfolio
+# Nikunj Singh: portfolio
 
-A dark, responsive developer portfolio built with React, TypeScript, Vite and Tailwind CSS. All project case studies are readable by scrolling. The decorative Three.js accent is optional and disabled for small screens and reduced motion.
+My portfolio site, live at **[nikunjsingh93.github.io/my-portfolio](https://nikunjsingh93.github.io/my-portfolio/)**.
 
-## Development
+I'm a senior frontend engineer working with React, Angular and TypeScript. The site covers my work at Arrow Electronics / SiliconExpert and four products I've shipped on my own.
 
-Use Node 24 (minimum 22.12).
+Built with React 19, TypeScript, Vite and Tailwind CSS. It is a static page with no backend, tracking or runtime API calls.
+
+## Run it
+
+Needs Node 22.12 or newer.
 
 ```sh
 npm ci
 npm run dev
-npm test
-npm run build
-npm run test:e2e
-npm run format:check
 ```
 
-Local browser tests use installed Microsoft Edge; CI installs Chromium. Tests cover desktop, mobile, reduced motion, real images, navigation, keyboard entry and automated WCAG A/AA checks.
+| Command | What it does |
+| --- | --- |
+| `npm run build` | Type-checks and builds to `dist/` |
+| `npm test` | Component tests (Vitest, Testing Library) |
+| `npm run test:e2e` | Browser tests on desktop, mobile and reduced motion (Playwright) |
+| `npm run format:check` | Prettier check |
 
-## Architecture
+Local browser tests use Microsoft Edge. CI uses Chromium.
 
-- `src/App.tsx`: page composition and semantic landmarks.
-- `src/sections/`: Hero, Credentials, Work, Experience, About and Contact.
-- `src/components/`: Header, Footer, ProjectCard and decorative rendering boundary.
-- `src/content.ts`: project content and professional links.
-- `src/utils/assets.ts`: repository-subpath-aware asset URLs.
-- `src/styles.css`: shared dark theme, component rules and consolidated responsive breakpoints.
-- `src/Accent.tsx`: lazy-loaded Three.js scene with lifecycle cleanup.
-- `tests/`: Playwright browser and accessibility checks.
+## How it's organized
 
-The page needs no backend, credentials, runtime API calls or analytics. DM Sans is locally bundled for contact links; developer typography uses system monospace fonts.
-
-## Deployment
-
-Repository: https://github.com/nikunjsingh93/my-portfolio
-
-GitHub Pages is configured to deploy through `.github/workflows/pages.yml`. Pushes to `main` run verification before deployment; pull requests run checks without publishing. The workflow builds a root-path copy for browser checks and a repository-path copy for deployment. Assets use Vite's base path, and navigation uses hash anchors without routing redirects.
-
-
-## Content and provenance
-
-The candidate provided professional details and the email `nikunj.singh@live.com`. No employer screenshots, internal data, unsupported employment dates or testimonials are included. The 30% load improvement and 20% engagement improvement are clearly marked as candidate-reported resume figures.
-
-Official project imagery is locally compressed; sources and notices are in [ASSETS.md](ASSETS.md) and `public/assets/licenses/`.
-
-No original resume PDF was available. Add the actual PDF to `public/` and set `links.resume` in `src/content.ts` to display a valid download.
+- `src/content.ts`: jobs, education, skills, projects and links. Most updates only touch this file.
+- `src/sections/`: one component per page section.
+- `src/components/`: header, footer and project card.
+- `src/styles.css`: theme and responsive rules.
+- `tests/`: browser tests.
 
 ## Accessibility and performance
 
-Semantic landmarks, keyboard skip link, visible focus, Escape-aware mobile navigation, reduced-motion support and a print layout. Main content never waits for the decorative 3D scene. Below-fold images load lazily; WebGL resources are disposed on unmount and rendering pauses while offscreen or hidden. Automated accessibility checks supplement manual review; they do not constitute a full assistive-technology audit.
+- Automated axe checks for WCAG A and AA run in CI before every deployment. They don't replace testing with a screen reader.
+- Skip link, visible focus, keyboard-friendly mobile menu and reduced-motion support.
+- Fonts are self-hosted, and images below the fold load lazily.
+
+## Deployment
+
+Pushing to `main` runs the checks, then deploys to GitHub Pages through `.github/workflows/pages.yml`.
+
+## Credits
+
+Screenshots are from my own projects: [Glass Keep](https://github.com/nikunjsingh93/react-glass-keep), [Liquid Photos](https://github.com/nikunjsingh93/react-liquid-photos), [Mochu AI](https://github.com/nikunjsingh93/Mochu-Local-AI-Assistant) and [Grain Camera](https://play.google.com/store/apps/details?id=com.graincamera). Cascadia Code and DM Sans are used under the SIL Open Font License. License texts are in `public/assets/licenses/`.

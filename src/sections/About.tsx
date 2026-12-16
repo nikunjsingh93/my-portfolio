@@ -1,3 +1,4 @@
+import { education, skills } from "../content";
 export default function About() {
   return (
     <section
@@ -40,19 +41,26 @@ export default function About() {
           doesn’t help.
         </p>
         <div className="education">
-          <span className="eyebrow">EDUCATION</span>
-          <h3>MS, Information Systems</h3>
-          <p>Northeastern University</p>
+          <p className="eyebrow">EDUCATION</p>
+          {education.map((item) => (
+            <div className="degree" key={item.degree}>
+              <h3>{item.degree}</h3>
+              <p>
+                {item.school} · {item.date}
+              </p>
+            </div>
+          ))}
         </div>
         <div className="skills">
-          <span className="eyebrow">MY EVERYDAY TOOLKIT</span>
-          <p>
-            React <span>·</span> Angular <span>·</span> TypeScript{" "}
-            <span>·</span> JavaScript
-            <br />
-            Tailwind CSS <span>·</span> REST APIs <span>·</span> Node.js{" "}
-            <span>·</span> Git
-          </p>
+          <p className="eyebrow">MY EVERYDAY TOOLKIT</p>
+          <dl>
+            {skills.map((skill) => (
+              <div key={skill.group}>
+                <dt>{skill.group}</dt>
+                <dd>{skill.items}</dd>
+              </div>
+            ))}
+          </dl>
         </div>
       </div>
     </section>

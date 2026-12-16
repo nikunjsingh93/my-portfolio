@@ -1,4 +1,4 @@
-import { links } from "../content";
+import { jobs, links } from "../content";
 import Arrow from "../components/Arrow";
 export default function Experience() {
   return (
@@ -29,44 +29,34 @@ export default function Experience() {
           </a>
         </div>
         <div className="experience-detail">
-          <p className="eyebrow">PROFESSIONAL WORK</p>
-          <h3>
-            Arrow Electronics <span>/ SiliconExpert</span>
-          </h3>
-          <p className="role">Senior Frontend Engineer</p>
-          <p>
-            Building Angular and React experiences with TypeScript, REST API
-            integration, and a focus on making complex information easier to
-            use.
-          </p>
-          <div className="impact-row">
-            <strong>
-              30<span>%</span>
-            </strong>
-            <div>
-              <h4>Faster page loads</h4>
-              <p>
-                Built and launched an Angular-based Supply Chain module
-                integrated with REST APIs.
+          {jobs.map((job) => (
+            <article className="job" key={job.company} aria-label={job.company}>
+              <h3>
+                {job.company} {job.unit && <span>/ {job.unit}</span>}
+              </h3>
+              <p className="role">
+                <span>{job.role}</span>
+                <span className="job-dates">{job.dates}</span>
               </p>
-            </div>
-          </div>
-          <div className="impact-row">
-            <strong>
-              20<span>%</span>
-            </strong>
-            <div>
-              <h4>Higher user engagement</h4>
-              <p>
-                Redesigned Compliance / Reports information architecture and
-                interactions.
-              </p>
-            </div>
-          </div>
-          <p className="metric-note">
-            Impact figures reported in my résumé; internal measurement data is
-            not public.
-          </p>
+              {job.impact.map((item) => (
+                <div className="impact-row" key={item.title}>
+                  <strong>
+                    {item.value}
+                    <span>%</span>
+                  </strong>
+                  <div>
+                    <h4>{item.title}</h4>
+                    <p>{item.detail}</p>
+                  </div>
+                </div>
+              ))}
+              <ul className="job-points">
+                {job.points.map((point) => (
+                  <li key={point}>{point}</li>
+                ))}
+              </ul>
+            </article>
+          ))}
         </div>
       </div>
     </section>

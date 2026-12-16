@@ -1,5 +1,4 @@
 import Arrow from "../components/Arrow";
-import DecorativeAccent from "../components/DecorativeAccent";
 import { asset } from "../utils/assets";
 export default function Hero() {
   return (
@@ -56,7 +55,9 @@ export default function Hero() {
           <span>MADE WITH</span>
           <strong>intent.</strong>
         </div>
-        <DecorativeAccent />
+        <svg className="spark" viewBox="0 0 100 100" aria-hidden="true">
+          <path d="M50 6v88M6 50h88M19 19l62 62M81 19 19 81" />
+        </svg>
         <p className="art-footnote">
           <span className="little-line" /> CODE. CRAFT. CURIOSITY.
         </p>

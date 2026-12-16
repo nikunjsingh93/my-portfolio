@@ -2,7 +2,7 @@ import { render, screen, within } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
 import { describe, expect, it } from "vitest";
 import App from "./App";
-import { projects } from "./content";
+import { jobs, projects } from "./content";
 
 describe("Recruiter reading path", () => {
   it("makes every project and its case study readable without extra interaction", () => {
@@ -19,9 +19,10 @@ describe("Recruiter reading path", () => {
         within(article).getByRole("link", { name: new RegExp(project.action) }),
       ).toHaveAttribute("href", project.url);
     }
-    expect(
-      screen.getByText(/Impact figures reported in my résumé/),
-    ).toBeVisible();
+    for (const job of jobs) {
+      expect(screen.getByRole("article", { name: job.company })).toBeVisible();
+      expect(screen.getByText(job.dates)).toBeVisible();
+    }
   });
   it("opens the mobile navigation, follows a section, and closes on Escape", async () => {
     const user = userEvent.setup();

@@ -1,3 +1,4 @@
+import "@fontsource-variable/cascadia-code/wght.css";
 import "@fontsource/dm-sans/latin-500.css";
 import React from "react";
 import ReactDOM from "react-dom/client";

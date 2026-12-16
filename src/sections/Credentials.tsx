@@ -2,8 +2,7 @@ export default function Credentials() {
   return (
     <div className="credentials shell">
       <p>
-        Built for scale.
-        <br />
+        Built for scale. <br />
         <span>Made for people.</span>
       </p>
       <div>
